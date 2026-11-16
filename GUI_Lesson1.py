@@ -1,0 +1,15 @@
+from tkinter import *#Allows you to write library specific functions straight away without writing library name first.
+window = Tk()
+window.title("GUI_Lesson1")
+window.geometry("300x300")
+window.config(background="blue")
+
+button1 = Button(window,text="Play",activebackground="orange",activeforeground="green",bg="red",fg="purple",width=10,height=5,bd=10)
+button1.pack(side="top")
+button2 = Button(window,text="Game",activebackground="grey",activeforeground="white",bg="orange",fg="red",width=10,height=3,bd=10)
+button2.pack(side="bottom")
+button3 = Button(window,text="Hello",activebackground="purple",activeforeground="pink",bg="teal",fg="orange",width=10,height=2,bd=5)
+button3.pack(side="left")
+button4 = Button(window,text="World",activebackground="green",activeforeground="orange",bg="purple",fg="white",width=10,height=2,bd=5)
+button4.pack(side="right")
+window.mainloop()
