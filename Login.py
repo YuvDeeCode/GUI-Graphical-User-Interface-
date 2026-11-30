@@ -1,0 +1,17 @@
+from tkinter import *
+window = Tk()
+window.title("Login_App")
+window.geometry("300x300")
+window.config(background = "red")
+
+lbl_u = Label(window,text = "Username: ")
+lbl_u.place(x=50,y=50)
+lbl_p = Label(window,text = "Password: ")
+lbl_p.place(x=50,y=100)
+click = Button(window,text = "Enter",command = window.destroy)
+click.place(x=50,y=150)
+e_u = Entry(window,width =20)
+e_p = Entry(window,width=20,show = "*")
+e_u.place(x=150,y=50)
+e_p.place(x=150,y=100)
+window.mainloop()
