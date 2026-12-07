@@ -1,0 +1,16 @@
+from tkinter import *
+window = Tk()
+window.title("Newsletter")
+window.geometry("400x200")
+window.config(bg = "light grey")
+
+lbl1 = Label(window,text = "Subscribe to our newsletter",bg = "light grey")
+lbl1.config(font="bold")
+lbl1.place(x=80,y=20)
+lbl2 = Label(window,text = "Email:",bg="light grey")
+lbl2.place(x=50,y=80)
+ent = Entry(window,width=20)
+ent.place(x=100,y=80)
+bt = Button(window,text="Subscribe")
+bt.place(x=150,y=130)
+window.mainloop()
